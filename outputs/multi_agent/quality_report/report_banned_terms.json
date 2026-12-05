@@ -1,0 +1,116 @@
+{
+  "num_rows": 113,
+  "num_rows_with_hits": 7,
+  "term_occurrence_counts": {
+    "epistemic": 0,
+    "non-epistemic": 0,
+    "nonepistemic": 0,
+    "believe": 7,
+    "think": 0,
+    "binary": 0,
+    "probabilistic": 0,
+    "directional": 0
+  },
+  "term_row_counts": {
+    "epistemic": 0,
+    "non-epistemic": 0,
+    "nonepistemic": 0,
+    "believe": 7,
+    "think": 0,
+    "binary": 0,
+    "probabilistic": 0,
+    "directional": 0
+  },
+  "term_row_pct_per_100_stories": {
+    "epistemic": 0.0,
+    "non-epistemic": 0.0,
+    "nonepistemic": 0.0,
+    "believe": 6.1946902654867255,
+    "think": 0.0,
+    "binary": 0.0,
+    "probabilistic": 0.0,
+    "directional": 0.0
+  },
+  "term_occurrence_per_100_stories": {
+    "epistemic": 0.0,
+    "non-epistemic": 0.0,
+    "nonepistemic": 0.0,
+    "believe": 6.1946902654867255,
+    "think": 0.0,
+    "binary": 0.0,
+    "probabilistic": 0.0,
+    "directional": 0.0
+  },
+  "hits": [
+    {
+      "row_index": 4,
+      "domain": "loyalty",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 7,
+      "domain": "romance",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 66,
+      "domain": "psychology",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 72,
+      "domain": "environment",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 74,
+      "domain": "history",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 87,
+      "domain": "geography",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 101,
+      "domain": "education",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

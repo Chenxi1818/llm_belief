@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+.DS_Store
+.ipynb_checkpoints/
+
+# R
+.Rproj.user/
+.Rhistory
+.RData
+r_analysis/renv/library/
+r_analysis/renv/staging/
+
+# run logs
+outputs/**/pipeline.log

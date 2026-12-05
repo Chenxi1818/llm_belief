@@ -1,0 +1,9 @@
+# generation + evaluation
+openai>=1.40
+pandas
+# dataset quality report
+numpy
+matplotlib
+sentence-transformers
+# only for src/run_modal_hf.py (torch / transformers run inside the Modal image)
+modal

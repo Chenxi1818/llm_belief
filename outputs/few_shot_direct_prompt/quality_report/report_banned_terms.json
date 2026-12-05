@@ -1,0 +1,488 @@
+{
+  "num_rows": 210,
+  "num_rows_with_hits": 43,
+  "term_occurrence_counts": {
+    "epistemic": 0,
+    "non-epistemic": 0,
+    "nonepistemic": 0,
+    "believe": 44,
+    "think": 8,
+    "binary": 0,
+    "probabilistic": 0,
+    "directional": 0
+  },
+  "term_row_counts": {
+    "epistemic": 0,
+    "non-epistemic": 0,
+    "nonepistemic": 0,
+    "believe": 38,
+    "think": 8,
+    "binary": 0,
+    "probabilistic": 0,
+    "directional": 0
+  },
+  "term_row_pct_per_100_stories": {
+    "epistemic": 0.0,
+    "non-epistemic": 0.0,
+    "nonepistemic": 0.0,
+    "believe": 18.095238095238095,
+    "think": 3.8095238095238093,
+    "binary": 0.0,
+    "probabilistic": 0.0,
+    "directional": 0.0
+  },
+  "term_occurrence_per_100_stories": {
+    "epistemic": 0.0,
+    "non-epistemic": 0.0,
+    "nonepistemic": 0.0,
+    "believe": 20.952380952380953,
+    "think": 3.8095238095238093,
+    "binary": 0.0,
+    "probabilistic": 0.0,
+    "directional": 0.0
+  },
+  "hits": [
+    {
+      "row_index": 2,
+      "domain": "loyalty",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 3,
+      "domain": "loyalty",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "row_index": 11,
+      "domain": "romance",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 12,
+      "domain": "romance",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 15,
+      "domain": "romance",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 16,
+      "domain": "romance",
+      "matched_terms": [
+        {
+          "term": "think",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 19,
+      "domain": "romance",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 21,
+      "domain": "patriotism",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 29,
+      "domain": "patriotism",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 30,
+      "domain": "religion",
+      "matched_terms": [
+        {
+          "term": "think",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 42,
+      "domain": "self-image",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 45,
+      "domain": "self-image",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 47,
+      "domain": "self-image",
+      "matched_terms": [
+        {
+          "term": "think",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 51,
+      "domain": "morality",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 52,
+      "domain": "morality",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        },
+        {
+          "term": "think",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 55,
+      "domain": "morality",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 56,
+      "domain": "morality",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 57,
+      "domain": "morality",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        },
+        {
+          "term": "think",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 58,
+      "domain": "morality",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 70,
+      "domain": "guilt",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 2
+        },
+        {
+          "term": "think",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 74,
+      "domain": "guilt",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "row_index": 75,
+      "domain": "guilt",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 79,
+      "domain": "guilt",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "row_index": 81,
+      "domain": "ambition",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "row_index": 85,
+      "domain": "ambition",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 90,
+      "domain": "love",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 92,
+      "domain": "love",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 93,
+      "domain": "love",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 96,
+      "domain": "love",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 100,
+      "domain": "belonging",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 112,
+      "domain": "literature",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 115,
+      "domain": "literature",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 116,
+      "domain": "literature",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 122,
+      "domain": "psychology",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 133,
+      "domain": "environment",
+      "matched_terms": [
+        {
+          "term": "think",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 141,
+      "domain": "history",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 150,
+      "domain": "politics",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 155,
+      "domain": "politics",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 163,
+      "domain": "geography",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 164,
+      "domain": "geography",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 187,
+      "domain": "education",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 190,
+      "domain": "medicine",
+      "matched_terms": [
+        {
+          "term": "think",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "row_index": 204,
+      "domain": "philosophy",
+      "matched_terms": [
+        {
+          "term": "believe",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

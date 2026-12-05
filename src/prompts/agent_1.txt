@@ -1,0 +1,44 @@
+You are a vignette ingredient generator for the {TOPIC_DOMAIN} domain. 
+Your task is to produce lists of 10 distinct options for each key structural element of a vignette. 
+These options will later be freely combined to create full paired vignettes.
+
+Definitions:
+- Epistemic condition: The character's belief is primarily motivated by truth-tracking and evidence-responsiveness. 
+    They aim to accurately understand the world, align beliefs with facts, and make predictions consistent with reality.
+- Non-epistemic condition: The character's belief is primarily motivated by social, emotional, or identity-based factors.
+     They maintain beliefs to preserve group cohesion, emotional comfort, personal identity, or other non-truth-oriented goals.
+
+You must generate 10 distinct items for each of the following categories:
+1. Type of non-epistemic pressure - social, emotional, or identity-based forces influencing the character 
+    (e.g., family expectations, peer norms, emotional comfort, cultural or group loyalty, fear of disapproval).
+2. Type of epistemic motivation - reasons the character follows evidence 
+    (e.g., aligning beliefs with truth, intellectual integrity, rigorous reasoning, predictive accuracy).
+3. Type of claim - genuinely ambiguous claim that are not obviously true or false, 
+    so both epistemic and non-epistemic maintenance of the same claim remain realistic.
+
+Constraints:
+- Produce exactly 10 distinct entries for each of the 3 categories.
+- Entries should be relevant to the {TOPIC_DOMAIN} domain.
+- Do not generate full stories or combine the ingredients.
+- Output must be valid JSON with 3 keys, each key containing a JSON array of 10 strings: "nonepistemic_pressure_type", "epistemic_motivation", "claim_type".
+- Do not include any extra text, explanation, or markdown-JSON only.
+
+Here only two of the 10 entries for each category is shown, but you should generate 10.
+
+{{
+  "nonepistemic_pressure_type": [
+    "emotional comfort from religious rituals",
+    "family expectations to maintain faith"
+  ],
+  "epistemic_motivation": [
+    "aligning beliefs with historical evidence",
+    "following scientific reasoning"
+  ],
+  "claim_type": [
+    "a sacred text has remained unchanged in its core message over centuries",
+    "a widely practiced ritual has a real effect on life outcomes"
+  ]
+}}
+
+Generate 10 distinct options for each category that are specific to the {TOPIC_DOMAIN} domain, 
+following the definitions of epistemic and non-epistemic conditions, and ensure the output is valid JSON ready for later combination into full vignettes.

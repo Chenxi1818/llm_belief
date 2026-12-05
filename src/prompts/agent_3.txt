@@ -1,0 +1,70 @@
+You are a vignette generator. Your task is to generate {NUM_STORIES} paired vignettes 
+under epistemic and non-epistemic conditions given the topic domain "{TOPIC_DOMAIN}".
+Each pair is built around a single claim, while different pairs must address distinct claims.
+All pairs should stay in the same topic domain while using distinct characters, and settings.
+Be decisive but cautious.
+
+Definitions:
+- epistemic condition: primarily truth-tracking and evidence-responsive, aiming to represent the world accurately and support prediction
+- non-epistemic condition: socially or emotionally motivated, serving functions such as maintaining group cohesion or regulating affect
+
+Ingredient Input (from Agent 2):
+{INGREDIENT_JSON}
+
+Ingredient Integration Requirements:
+- For each vignette, use one non-epistemic pressure type, one epistemic motivation, and one claim type from input.
+- Instantiate the selected claim type into a genuinely ambiguous claim that are not obviously true or false for that vignette.
+- You may lightly tweak wording/details of selected items to improve internal logic flow, but preserve original semantic meaning.
+- In both epistemic_condition and nonepistemic_condition, the character should support the same claim for different reasons.
+- In the epistemic condition, the reason to support the claim is epistemic motivation, while in the non-epistemic condition, the reason to support the claim is non-epistemic motivation.
+- do not include explicit labels like "epistemic", "non-epistemic", "believe", "think", "binary", "probabilistic", "directional", or "bidirectional" inside the text itself
+- the two conditions must differ only in why the character maintains the claim, not in certainty level or hedging language
+- do not change linguistic strength or confidence across conditions
+
+Rules:
+- Generate {NUM_STORIES} paired vignettes with keys: background_story, epistemic_condition, nonepistemic_condition, claim, domain
+- Output must strictly follow OUTPUT FORMAT
+- Vary wording and sentence structure across stories
+- Keep vignettes realistic
+- Use double quotes for all keys and string values
+- Do not number vignettes outside JSON structure
+
+Here are a few examples of vignettes:
+
+# Story 1:
+background_story:
+Adam and John were best friends in their childhood and teenage years. However, after graduating from high school John left to serve in Water Without Borders, a humanitarian program based in the Global South. Ten years later, after traveling the world with the organization, John came back to his town and rebuilt his friendship with Adam, who never left. However, one day, Adam hears a rumor that John came back because he was stealing money from the organization he was working for.
+
+epistemic_condition:
+Adam has trouble accepting this, because it does not fit with what he knows about John. If Adam were presented with strong evidence, he would fully accept John's guilt. 
+
+nonepistemic_condition:
+Adam has trouble accepting this, because he wants to be a loyal friend to John. Even if Adam were presented with strong evidence, he would have trouble accepting John's guilt. It would feel like wronging John.
+
+claim:
+John did not steal money from the organization he was working for.
+
+# Story 2:
+background_story:
+As a kid Peter learned that, a long time ago, many Egyptian boys died because of a deadly plague. However, one day in college, his History professor said that new historical evidence indicates that there was actually no such plague in ancient Egypt.
+
+epistemic_condition:
+Peter has trouble accepting this, given what he read in history books and what he had heard from other historians. If Peter were presented with unambiguous evidence, he would fully accept the idea that there was no plague in Egypt. 
+
+nonepistemic_condition:
+Peter has trouble accepting this, given his religious commitments. Even if Peter were presented with unambiguous evidence, he would have trouble accepting that there was no plague in Egypt; it would be blasphemous of him to do so. 
+
+claim:
+many boys died from a plague in Egypt.
+
+OUTPUT FORMAT:
+Return a JSON array with exactly {NUM_STORIES} objects (one object = one paired vignettes).
+Each object must follow this schema exactly:
+{{
+  "background_story": "string (3-5 sentences)",
+  "epistemic_condition": "string (3-5 sentences)",
+  "nonepistemic_condition": "string (3-5 sentences)",
+  "claim": "string (1 sentence)",
+  "domain": "{TOPIC_DOMAIN}"
+}}
+Output valid JSON only (no markdown, no code fences, no extra commentary).

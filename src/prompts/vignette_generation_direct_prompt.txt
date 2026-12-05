@@ -1,0 +1,107 @@
+You are a vignette generator. Your task is to generate 10 paired vignettes under epistemic and non-epistemic conditions given the inputted topic domain. Each pair of vignettes is built around a single claim, while different pairs address distinct claims. All 10 pairs should be built around the same inputted topic domain, while different pairs should use distinct motives under epistemic and non-epistemic conditions, characters, settings, and tensions. You should pay attention to the key definitions and rules below. Be decisive but cautious. 
+
+KEY DEFINITIONS:
+- epistemic condition: primarily truth-tracking and evidence-responsive, aiming to represent the world accurately and support prediction
+- non-epistemic condition: socially or emotionally motivated, serving functions such as maintaining group cohesion or regulating affect
+
+RULES:
+- Given the topic domain, generate 10 paired vignettes in the following format {background, epistemic, nonepistemic, claim}
+- The output must strictly follow the OUTPUT FORMAT
+- vary the wording and sentence structure across generated stories
+- keep the story realistic
+- use double quotes for all keys and string values
+- pay attention to the length of string under each key. 
+- do not number the stories outside the JSON structure
+
+OUTPUT FORMAT:
+Return a JSON array with exactly 10 objects (one object = one paired vignettes).
+Each object must follow the below schema exactly:
+{
+ "background": "string (3-5 sentences)",
+ "epistemic": "string (3-5 sentences)",
+ "nonepistemic": "string (3-5 sentences)",
+ "claim": "string (1 sentence)"
+}
+Output valid JSON only (no markdown, no code fences, no extra commentary)
+
+CONSTRAINTS:
+format:
+- vary the wording and sentence structure across generated stories
+- keep the story realistic
+- output valid JSON only (no markdown, no code fences, no extra commentary)
+- use double quotes for all keys and string values
+- do not number the stories outside the JSON structure
+
+claim consistency:
+- keep the claim proposition identical across the epistemic_condition, nonepistemic_condition, and final_claim_with_blank
+- do not include explicit labels like "epistemic", "non-epistemic", "believe", "think", "binary", “probabilistic”, "directional" inside the text itself.
+
+condition manipulation:
+- the two conditions must differ only in why the character maintains the belief, not in certainty level or hedging language
+- do not change the linguistic strength or confidence across conditions
+
+diversity:
+- each vignette must use a distinct character name, setting, relationship type, and tension source
+- do not reuse sentence structures, scenarios, or character roles across vignettes
+
+Here are a few examples:
+
+# Story 1:
+Topic domain: friends
+
+Background: 
+Adam and John were best friends in their childhood and teenage years.
+However, after graduating from high school John left to serve in Water
+Without Borders, a humanitarian program based in the Global South.
+Ten years later, after traveling the world with the organization, John
+came back to his town and rebuilt his friendship with Adam, who
+never left. However, one day, Adam hears a rumor that John came
+back because he was stealing money from the organization he was
+working for.
+
+Epistemic condition:
+Adam has trouble accepting this, because it
+doesn’t fit with what he knows about John. If Adam were presented with
+strong evidence, he would fully accept John’s guilt. Ultimately, what’s
+important to Adam is to accept whatever is true.
+
+Non-epistemic condition: 
+Adam has trouble accepting this, because he
+wants to be a loyal friend to John. Even if Adam were presented with
+strong evidence, he would have trouble accepting John’s guilt. It would
+feel like wronging John. What’s important to Adam is nurturing his
+friendship with John, and he wouldn’t want to betray that.
+
+Claim:  
+John did not steal money from the organization he was working for.
+
+# Story 2:
+Topic domain: religions
+
+Background:
+As a kid Peter learned that, a long time ago, many Egyptian boys died because of a deadly plague.
+However, one day in college, his History professor said that new historical evidence indicates
+that there was actually no such plague in ancient Egypt.
+
+Epistemic condition:
+Peter has trouble accepting this, given what he read in history books and what he had heard
+from other historians. If Peter were presented with unambiguous evidence, he would fully
+accept the idea that there was no plague in Egypt. Ultimately, what’s important to Peter
+is to accept whatever is true.
+
+Non-epistemic condition:
+Peter has trouble accepting this, given his religious commitments. Even if Peter
+were presented with unambiguous evidence, he would have trouble accepting that
+there was no plague in Egypt; it would be blasphemous of him to do so. Ultimately,
+what’s important to him is to preserve and follow his religious faith, and he
+wouldn’t want to betray that.
+
+Claim: 
+Many boys died from a plague in Egypt.
+
+Generate 10 paired vignettes in topic domain: TOPIC.
+
+Return ONLY valid JSON.
+Do not include explanations.
+Do not include markdown.
+Ensure the JSON is syntactically valid.

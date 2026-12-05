@@ -1,0 +1,128 @@
+[
+  {
+    "mode": "direct",
+    "domain": "loyalty",
+    "expected_num_stories": 10,
+    "num_rows": 10
+  },
+  {
+    "mode": "direct",
+    "domain": "romance",
+    "expected_num_stories": 10,
+    "num_rows": 10
+  },
+  {
+    "mode": "direct",
+    "domain": "patriotism",
+    "expected_num_stories": 10,
+    "num_rows": 10
+  },
+  {
+    "mode": "direct",
+    "domain": "religion",
+    "expected_num_stories": 10,
+    "num_rows": 10
+  },
+  {
+    "mode": "direct",
+    "domain": "self-image",
+    "expected_num_stories": 10,
+    "num_rows": 10
+  },
+  {
+    "mode": "direct",
+    "domain": "morality",
+    "expected_num_stories": 10,
+    "num_rows": 10
+  },
+  {
+    "mode": "direct",
+    "domain": "pride",
+    "expected_num_stories": 10,
+    "num_rows": 10
+  },
+  {
+    "mode": "direct",
+    "domain": "guilt",
+    "expected_num_stories": 10,
+    "num_rows": 10
+  },
+  {
+    "mode": "direct",
+    "domain": "ambition",
+    "expected_num_stories": 10,
+    "num_rows": 10
+  },
+  {
+    "mode": "direct",
+    "domain": "love",
+    "expected_num_stories": 10,
+    "num_rows": 10
+  },
+  {
+    "mode": "direct",
+    "domain": "belonging",
+    "expected_num_stories": 10,
+    "num_rows": 10
+  },
+  {
+    "mode": "direct",
+    "domain": "literature",
+    "expected_num_stories": 10,
+    "num_rows": 10
+  },
+  {
+    "mode": "direct",
+    "domain": "psychology",
+    "expected_num_stories": 10,
+    "num_rows": 10
+  },
+  {
+    "mode": "direct",
+    "domain": "environment",
+    "expected_num_stories": 10,
+    "num_rows": 10
+  },
+  {
+    "mode": "direct",
+    "domain": "history",
+    "expected_num_stories": 10,
+    "num_rows": 10
+  },
+  {
+    "mode": "direct",
+    "domain": "politics",
+    "expected_num_stories": 10,
+    "num_rows": 10
+  },
+  {
+    "mode": "direct",
+    "domain": "geography",
+    "expected_num_stories": 10,
+    "num_rows": 10
+  },
+  {
+    "mode": "direct",
+    "domain": "nutrition",
+    "expected_num_stories": 10,
+    "num_rows": 10
+  },
+  {
+    "mode": "direct",
+    "domain": "education",
+    "expected_num_stories": 10,
+    "num_rows": 10
+  },
+  {
+    "mode": "direct",
+    "domain": "medicine",
+    "expected_num_stories": 10,
+    "num_rows": 10
+  },
+  {
+    "mode": "direct",
+    "domain": "philosophy",
+    "expected_num_stories": 10,
+    "num_rows": 10
+  }
+]

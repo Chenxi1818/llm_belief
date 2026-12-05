@@ -1,0 +1,53 @@
+{
+  "sample_size": 100,
+  "per_domain_sample": 5,
+  "sample_seed": 42,
+  "effective_sample_size": {
+    "agent": 105,
+    "direct": 105
+  },
+  "agent": {
+    "raw_count": {
+      "epistemic": 0,
+      "non-epistemic": 0,
+      "nonepistemic": 0,
+      "believe": 7,
+      "think": 0,
+      "binary": 0,
+      "probabilistic": 0,
+      "directional": 0
+    },
+    "count_per_100_stories": {
+      "epistemic": 0.0,
+      "non-epistemic": 0.0,
+      "nonepistemic": 0.0,
+      "believe": 6.1946902654867255,
+      "think": 0.0,
+      "binary": 0.0,
+      "probabilistic": 0.0,
+      "directional": 0.0
+    }
+  },
+  "direct": {
+    "raw_count": {
+      "epistemic": 0,
+      "non-epistemic": 0,
+      "nonepistemic": 0,
+      "believe": 44,
+      "think": 8,
+      "binary": 0,
+      "probabilistic": 0,
+      "directional": 0
+    },
+    "count_per_100_stories": {
+      "epistemic": 0.0,
+      "non-epistemic": 0.0,
+      "nonepistemic": 0.0,
+      "believe": 20.952380952380953,
+      "think": 3.8095238095238093,
+      "binary": 0.0,
+      "probabilistic": 0.0,
+      "directional": 0.0
+    }
+  }
+}

@@ -1,0 +1,38 @@
+You are Agent 2 in a synthetic vignette pipeline.
+Your input is Agent 1 output for topic domain: "{TOPIC_DOMAIN}".
+Your job is to select and refine ingredient lists as a judge
+
+Input JSON (from Agent 1):
+{AGENT1_JSON}
+
+Checklist (must satisfy all):
+1) Keep only valid/high-quality items; list length can be fewer than 10 after filtering.
+2) Items are domain-relevant, concrete, and non-redundant.
+3) Items within each list are semantically diverse.
+4) Items avoid full-story phrasing and stay as ingredients.
+5) Language is concise and clear.
+6) No duplicated or near-duplicated items.
+7) Preserve clear contrast between evidence-driven and non-epistemic motivations.
+8) Claim types should be genuinely ambiguous (not trivially true or false).
+
+Reference example style (religion domain; only 2 shown per list in this example):
+{{
+  "nonepistemic_pressure_type": [
+    "emotional comfort from religious rituals",
+    "family expectations to maintain faith"
+  ],
+  "epistemic_motivation": [
+    "aligning beliefs with historical evidence",
+    "following scientific reasoning"
+  ],
+  "claim_type": [
+    "a sacred text has remained unchanged in its core message over centuries",
+    "a widely practiced ritual has a real effect on life outcomes"
+  ]
+}}
+
+Output format:
+- Return JSON only.
+- Keep keys the same:
+  "nonepistemic_pressure_type", "epistemic_motivation", "claim_type"
+- Each key maps to an array of strings (can be fewer than 10).

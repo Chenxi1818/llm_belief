@@ -1,0 +1,25 @@
+{
+  "sample_size": 100,
+  "per_domain_sample": 5,
+  "sample_seed": 42,
+  "fields": {
+    "background_story": {
+      "num_rows": 105,
+      "mean_self_bleu_4": 0.17802661146087667,
+      "median_self_bleu_4": 0.16759866944307295,
+      "p95_self_bleu_4": 0.2904466255687942
+    },
+    "epistemic_condition": {
+      "num_rows": 105,
+      "mean_self_bleu_4": 0.2481125382201368,
+      "median_self_bleu_4": 0.24460949326708067,
+      "p95_self_bleu_4": 0.34061149325423
+    },
+    "nonepistemic_condition": {
+      "num_rows": 105,
+      "mean_self_bleu_4": 0.29288605830960746,
+      "median_self_bleu_4": 0.2973907229189365,
+      "p95_self_bleu_4": 0.4108197672011813
+    }
+  }
+}
